@@ -1,5 +1,6 @@
-def calculate_discount(total_spent):
-    if total_spent >= 50000000:
+def calculate_discount(total_order_before, order_amount):
+    if total_order_before >= 50000000:
         return 0.1
-    else:
-        return 0.0
+    if total_order_before + order_amount >= 50000000:
+        return 0.1  
+    return 0.0
